@@ -1,0 +1,34 @@
+/* ナビとフッターの色 */
+.bg-shuri { background-color: #a8261d; }
+
+/* ボタンの色（Bootstrap の変数を上書き） */
+.btn-shuri {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #a8261d;
+  --bs-btn-border-color: #a8261d;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #861e17;
+  --bs-btn-hover-border-color: #861e17;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #6e1913;
+  --bs-btn-active-border-color: #6e1913;
+}
+
+/* ヒーロー：images/hero.jpg があれば写真、なければ赤一色 */
+.hero {
+  background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+              url("images/hero.jpg") center / cover #7a1f1a;
+}
+
+/* 固定ナビで見出しが隠れないようにする */
+section { scroll-margin-top: 4.5rem; }
+
+/* 上の文字の色（ヒーローとナビ） */
+.hero h1, .hero p { color: #ffe08a; }
+
+.navbar.bg-shuri {
+  --bs-navbar-color: #ffe08a;
+  --bs-navbar-brand-color: #ffe08a;
+  --bs-navbar-brand-hover-color: #fff;
+  --bs-navbar-hover-color: #fff;
+}
